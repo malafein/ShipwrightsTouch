@@ -142,4 +142,8 @@ If one of these keybindings is also bound to a game action, a warning is written
 
 This project is licensed under the **GNU General Public License v3.0 (GPLv3)**. You are free to modify and redistribute this mod under the same license terms.
 
-**Development Note:** This mod was primarily developed with the assistance of **Google Antigravity**, **Gemini**, and **Claude**. The source code is open to the community to learn from, modify, and improve.
+The source code is open to the community to learn from, modify, and improve.
+
+## AI Disclosure
+
+Most of this mod's code was written by AI coding assistants: Claude (through Claude Code), and earlier Gemini and Google Antigravity. I lead the work: I design the features, direct the changes, review every change and test each release in-game before it ships. This README and the mod page text are also drafted with AI, and edited by me. The full source and its development history are on [GitHub](https://github.com/malafein/ShipwrightsTouch).
